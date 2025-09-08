@@ -1,0 +1,15 @@
+# --- Place this file at the project root and name it `.env` ---
+# Clerk (Frontend)
+VITE_CLERK_PUBLISHABLE_KEY=pk_test_cmF0aW9uYWwtc3VuYmVhbS00Mi5jbGVyay5hY2NvdW50cy5kZXYk
+
+# Google AI Studio (Gemini) — if using directly from the browser, restrict by HTTP referrer
+VITE_GEMINI_API_KEY=AIzaSyDm8PY9mPeWUu-zynKssds_AZdlLiXOGiA
+
+# Firebase Web App Config
+VITE_FIREBASE_API_KEY=AIzaSyC9_twKUZjWTkTsrNWLFPsSe1fUw_MEUR8
+VITE_FIREBASE_AUTH_DOMAIN=ai-interview-aaf76.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=ai-interview-aaf76
+VITE_FIREBASE_STORAGE_BUCKET=ai-interview-aaf76.appspot.com
+VITE_FIREBASE_MESSAGING_SENDER_ID=782038963372
+VITE_FIREBASE_APP_ID=1:782038963372:web:594ea95600ca86fb9c3b09
+VITE_FIREBASE_MEASUREMENT_ID=G-Z5NYVLFK26
